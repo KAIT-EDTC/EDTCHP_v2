@@ -2,7 +2,8 @@ import type { BlogEntry } from './blog.ts';
 
 /**
  * ブログのカテゴリ(ブログごとに 1 つ)
- * dashboard の shared/src/blog.ts の BLOG_CATEGORIES と必ず同じにする（変更するときは両方のリポジトリを直す）。
+ * dashboard もこの一覧を /blog/categories.json から読むので、追加や表示名の変更はここだけでよい。
+ * id は記事やページの URL に入るので後から変えない。使えるのは半角の英小文字・数字・ハイフンだけ。
  */
 export const BLOG_CATEGORIES = [
     {
