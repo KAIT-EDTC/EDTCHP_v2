@@ -21,8 +21,16 @@ const links = [
         <span class="footer-name">EDTC</span>
     </div>
     <p class="footer-info">学校法人 幾徳学園 神奈川工科大学<br />mail :kait.edtc@gmail.com</p>
-    <p class="footer-copy">&copy; {new Date().getFullYear()} KAIT EDTC All Rights Reserved</p>
+    <p class="footer-copy">&copy; <span id="copyright-year">{new Date().getFullYear()}</span> KAIT EDTC All Rights Reserved</p>
 </footer>
+
+<script>
+    // 静的アセットで配信するため、動的に西暦を表示するようにする
+    const copyrightYear = document.getElementById('copyright-year');
+    if (copyrightYear) {
+        copyrightYear.textContent = String(new Date().getFullYear());
+    }
+</script>
 
 <style>
     .footer {
